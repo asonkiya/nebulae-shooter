@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://bplyr00001"]
+
+[ext_resource type="Script" path="res://scripts/player.gd" id="1_player1"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_player1"]
+radius = 16.0
+
+[node name="Player" type="CharacterBody2D"]
+collision_layer = 2
+collision_mask = 4
+script = ExtResource("1_player1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_player1")
+
+[node name="BoltSpawn" type="Marker2D" parent="."]
+position = Vector2(30, 0)

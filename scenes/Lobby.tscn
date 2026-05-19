@@ -1,0 +1,44 @@
+[gd_scene load_steps=2 format=3 uid="uid://lobby0001"]
+
+[ext_resource type="Script" path="res://scripts/lobby.gd" id="1_lobby1"]
+
+[node name="Lobby" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1_lobby1")
+
+[node name="Center" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="VBox" type="VBoxContainer" parent="Center"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Title" type="Label" parent="Center/VBox"]
+layout_mode = 2
+text = "LOBBY"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 32
+
+[node name="PlayerList" type="VBoxContainer" parent="Center/VBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(300, 80)
+theme_override_constants/separation = 6
+
+[node name="Status" type="Label" parent="Center/VBox"]
+layout_mode = 2
+text = ""
+horizontal_alignment = 1
+
+[node name="StartBtn" type="Button" parent="Center/VBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(300, 48)
+text = "Start Game"
+visible = false
+
+[connection signal="pressed" from="Center/VBox/StartBtn" to="." method="_on_start_pressed"]

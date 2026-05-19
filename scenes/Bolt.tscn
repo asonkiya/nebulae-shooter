@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://bbolt00001"]
+
+[ext_resource type="Script" path="res://scripts/bolt.gd" id="1_bolt1"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_bolt1"]
+radius = 3.0
+height = 10.0
+
+[node name="Bolt" type="Area2D"]
+collision_layer = 4
+collision_mask = 2
+script = ExtResource("1_bolt1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CapsuleShape2D_bolt1")

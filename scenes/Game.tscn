@@ -1,0 +1,17 @@
+[gd_scene load_steps=2 format=3 uid="uid://bgame00001"]
+
+[ext_resource type="Script" path="res://scripts/game.gd" id="2_game1"]
+
+[node name="Game" type="Node2D"]
+script = ExtResource("2_game1")
+
+[node name="Camera" type="Camera2D" parent="."]
+zoom = Vector2(1.2, 1.2)
+
+[node name="Stars" type="Node" parent="."]
+
+[node name="Asteroids" type="Node" parent="."]
+
+[node name="Players" type="Node2D" parent="."]
+
+[node name="Bolts" type="Node" parent="."]
